@@ -1,0 +1,246 @@
+[
+ {
+  "key": "Men",
+  "title": "Men's Collection",
+  "sub": "T-Shirts, Polos, Hoodies & more",
+  "icon": "mens",
+  "subs": [
+   [
+    "T-Shirts",
+    "Half Sleeve T-shirt"
+   ],
+   [
+    "Polo",
+    "Polo T-shirt"
+   ],
+   [
+    "Full Sleeve",
+    "Full Sleeve T-shirt"
+   ],
+   [
+    "Hoodie",
+    "Hoodie"
+   ],
+   [
+    "Sweatshirt",
+    "Sweatshirt"
+   ],
+   [
+    "Jacket",
+    "Jacket"
+   ],
+   [
+    "Shirts",
+    "Shirt"
+   ],
+   [
+    "Joggers",
+    "Joggers"
+   ],
+   [
+    "Shorts",
+    "Shorts"
+   ],
+   [
+    "Jeans",
+    "Jeans"
+   ],
+   [
+    "Panjabi",
+    "Panjabi"
+   ],
+   [
+    "View All",
+    null
+   ]
+  ]
+ },
+ {
+  "key": "Women",
+  "title": "Women's Collection",
+  "sub": "Kurti, Tops, T-Shirts & more",
+  "icon": "womens",
+  "subs": [
+   [
+    "T-Shirts",
+    "Half Sleeve T-shirt"
+   ],
+   [
+    "Kurti & Tops",
+    "Kurti"
+   ],
+   [
+    "Full Sleeve",
+    "Full Sleeve T-shirt"
+   ],
+   [
+    "Sweatshirt",
+    "Sweatshirt"
+   ],
+   [
+    "Shrug",
+    "Shrug"
+   ],
+   [
+    "Trouser",
+    "Trouser"
+   ],
+   [
+    "Palazzo",
+    "Palazzo"
+   ],
+   [
+    "Leggings",
+    "Leggings"
+   ],
+   [
+    "Panjabi",
+    "Panjabi"
+   ],
+   [
+    "View All",
+    null
+   ]
+  ]
+ },
+ {
+  "key": "Kids",
+  "title": "Kids Collection",
+  "sub": "Boys & Girls Clothing",
+  "icon": "kids",
+  "subs": [
+   [
+    "T-Shirts",
+    "Half Sleeve T-shirt"
+   ],
+   [
+    "Polo",
+    "Polo T-shirt"
+   ],
+   [
+    "Shorts",
+    "Shorts"
+   ],
+   [
+    "Frock",
+    "Frock"
+   ],
+   [
+    "Trouser",
+    "Trouser"
+   ],
+   [
+    "Hoodie",
+    "Hoodie"
+   ],
+   [
+    "Sweatshirt",
+    "Sweatshirt"
+   ],
+   [
+    "Two Piece Set",
+    "Trouser"
+   ],
+   [
+    "View All",
+    null
+   ]
+  ]
+ },
+ {
+  "key": "Teens",
+  "title": "Teens Collection",
+  "sub": "Teen Boys & Girls",
+  "icon": "teens",
+  "subs": [
+   [
+    "Boys T-Shirt",
+    "Half Sleeve T-shirt"
+   ],
+   [
+    "Boys Panjabi",
+    "Panjabi"
+   ],
+   [
+    "Boys Hoodie",
+    "Hoodie"
+   ],
+   [
+    "Boys Joggers",
+    "Joggers"
+   ],
+   [
+    "Girls Kurti",
+    "Kurti"
+   ],
+   [
+    "Girls Hoodie",
+    "Hoodie"
+   ],
+   [
+    "Girls Sweatshirt",
+    "Sweatshirt"
+   ],
+   [
+    "View All",
+    null
+   ]
+  ]
+ },
+ {
+  "key": "Sports",
+  "title": "Sports Collection",
+  "sub": "Jerseys, Activewear & more",
+  "icon": "sports",
+  "subs": [
+   [
+    "Jersey",
+    "Jersey"
+   ],
+   [
+    "Sports T-shirt",
+    "Half Sleeve T-shirt"
+   ],
+   [
+    "Shorts",
+    "Shorts"
+   ],
+   [
+    "View All",
+    null
+   ]
+  ]
+ },
+ {
+  "key": "Winterwear",
+  "title": "Winter Collection (2026-27)",
+  "sub": "Jackets, Hoodies, Sweatshirts & more",
+  "icon": "winterwear",
+  "subs": [
+   [
+    "Hoodie",
+    "Hoodie"
+   ],
+   [
+    "Jacket",
+    "Jacket"
+   ],
+   [
+    "Sweatshirt",
+    "Sweatshirt"
+   ],
+   [
+    "Joggers",
+    "Joggers"
+   ],
+   [
+    "Full Sleeve T-shirt",
+    "Full Sleeve T-shirt"
+   ],
+   [
+    "View All",
+    null
+   ]
+  ]
+ }
+]
